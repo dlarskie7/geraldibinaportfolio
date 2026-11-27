@@ -263,6 +263,7 @@ a.shead__side:hover { color: var(--signal); }
 .cap h3 { font-size: 1.25rem; font-weight: 620; font-variation-settings: "wdth" 110; letter-spacing: -.01em; }
 .cap p { color: var(--ink-2); max-width: 56ch; }
 .cap__tools { line-height: 1.75; padding-top: .2em; }
+.cap__side { display: grid; gap: 14px; align-content: start; }
 .ai { display: flex; flex-wrap: wrap; gap: 8px; align-content: start; }
 .ai li {
   display: inline-flex; align-items: center; gap: 8px;
