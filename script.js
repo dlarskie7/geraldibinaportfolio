@@ -173,6 +173,7 @@
     { group: 'Sections', label: 'Selected work', hint: '#work', run: scrollToEl('#work') },
     { group: 'Sections', label: 'Capabilities', hint: '#capabilities', run: scrollToEl('#capabilities') },
     { group: 'Sections', label: 'Experience', hint: '#experience', run: scrollToEl('#experience') },
+    { group: 'Sections', label: 'Education', hint: '#education', run: scrollToEl('#education') },
     { group: 'Sections', label: 'Contact', hint: '#contact', run: scrollToEl('#contact') },
     ...rows.map((r) => ({
       group: 'Projects', label: $('.row__name', r).firstChild.textContent.trim(),
