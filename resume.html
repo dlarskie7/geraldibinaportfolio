@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gerald Ibina — Résumé</title>
+  <meta name="description" content="Résumé of Gerald Ibina, full-stack web developer specializing in WordPress, Shopify and AI-assisted development.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Fragment+Mono&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --backdrop: #E7E7E2;
+      --paper: #FFFFFF;
+      --ink: #0B0B0B;
+      --ink-2: #4A4A45;
+      --ink-3: #85857E;
+      --line: rgba(11, 11, 11, .13);
+      --accent: #2A36FF;
+      --f-display: "Archivo", ui-sans-serif, system-ui, sans-serif;
+      --f-mono: "Fragment Mono", ui-monospace, Consolas, monospace;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) { --backdrop: #0C0C0C; }
+    }
+    :root[data-theme="dark"] { --backdrop: #0C0C0C; }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--backdrop); color: var(--ink);
+      font-family: var(--f-display); font-size: 15px; line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    h1, h2, h3, p, ul { margin: 0; }
+    ul { padding: 0; list-style: none; }
+
+    /* Toolbar (screen only) */
+    .bar {
+      position: sticky; top: 0; z-index: 10;
+      display: flex; justify-content: space-between; align-items: center; gap: 12px;
+      padding: 12px clamp(16px, 4vw, 32px);
+      background: color-mix(in srgb, var(--backdrop) 82%, transparent);
+      backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+    }
+    .bar__back { font-weight: 600; text-decoration: none; color: var(--bar-ink, #141412); }
+    @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .bar__back { --bar-ink: #EDEAE1; } }
+    :root[data-theme="dark"] .bar__back { --bar-ink: #EDEAE1; }
+    .bar__actions { display: flex; gap: 8px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: .5em; height: 40px; padding: 0 1.1em;
+      border-radius: 0; font: 600 .9rem var(--f-display); text-decoration: none; cursor: pointer;
+      border: 1px solid transparent; transition: transform .3s cubic-bezier(.2,.7,.1,1);
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn--accent { background: var(--accent); color: #fff; }
+    .btn--ghost { background: var(--paper); color: var(--ink); border-color: var(--line); }
+    .btn svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+    /* Sheet */
+    .sheet {
+      width: min(100% - 32px, 860px); margin: 12px auto 64px;
+      background: var(--paper);
+      padding: clamp(28px, 6vw, 64px);
+      border: 1px solid var(--line);
+    }
+    .head { display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: end; padding-bottom: 28px; border-bottom: 2px solid var(--ink); }
+    .head h1 { font-size: clamp(2.2rem, 5.6vw, 3.4rem); line-height: .92; letter-spacing: -.02em; font-weight: 760; font-variation-settings: "wdth" 125; text-transform: uppercase; }
+    .head__role { margin-top: 12px; font-size: 1.1rem; color: var(--ink-2); }
+    .contact { display: grid; gap: 4px; text-align: right; font-family: var(--f-mono); font-size: .78rem; color: var(--ink-2); }
+    .contact a { text-decoration: none; }
+    .contact a:hover { color: var(--accent); }
+
+    section { display: grid; grid-template-columns: 150px 1fr; gap: 24px; padding: 26px 0; border-bottom: 1px solid var(--line); }
+    section:last-child { border-bottom: 0; }
+    h2 { font-family: var(--f-mono); font-size: .74rem; font-weight: 400; color: var(--ink-3); padding-top: .3em; }
+    .summary { color: var(--ink-2); }
+
+    .skills { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 28px; }
+    .skills h3 { font-size: .92rem; font-weight: 600; letter-spacing: -.01em; }
+    .skills p { color: var(--ink-2); font-size: .88rem; line-height: 1.45; }
+
+    .job + .job { margin-top: 22px; }
+    .job__top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+    .job h3 { font-size: 1.12rem; font-weight: 600; letter-spacing: -.02em; }
+    .job__org { color: var(--accent); font-weight: 450; }
+    .job__when { font-family: var(--f-mono); font-size: .75rem; color: var(--ink-3); white-space: nowrap; }
+    .job ul { margin-top: 8px; display: grid; gap: 4px; }
+    .job li { position: relative; padding-left: 16px; color: var(--ink-2); font-size: .92rem; }
+    .job li::before { content: ""; position: absolute; left: 0; top: .7em; width: 8px; height: 1.5px; background: var(--ink-3); }
+
+    .work { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 28px; }
+    .work a { display: flex; justify-content: space-between; gap: 8px; text-decoration: none; padding: 6px 0; border-bottom: 1px dashed var(--line); font-size: .92rem; }
+    .work a span { color: var(--ink-3); font-family: var(--f-mono); font-size: .72rem; }
+    .work a:hover { color: var(--accent); }
+
+    .note { color: var(--ink-3); font-size: .88rem; }
+
+    @media (max-width: 640px) {
+      .head { grid-template-columns: 1fr; }
+      .contact { text-align: left; }
+      section { grid-template-columns: 1fr; gap: 12px; }
+      .skills, .work { grid-template-columns: 1fr; }
+      .bar__actions .btn--ghost { display: none; }
+    }
+
+    @page { size: A4; margin: 12mm 14mm; }
+    @media print {
+      body { background: #fff; font-size: 9.6pt; line-height: 1.45; }
+      .bar { display: none; }
+      .sheet { width: auto; margin: 0; padding: 0; box-shadow: none; border-radius: 0; background: #fff; }
+      .head { padding-bottom: 18px; }
+      .head h1 { font-size: 26pt; }
+      .sheet { border: 0; }
+      section { grid-template-columns: 120px 1fr; gap: 18px; padding: 14px 0; }
+      .job + .job { margin-top: 14px; }
+      .job li { font-size: 9.4pt; break-inside: avoid; }
+      .job__top { break-after: avoid; }
+      .skills { gap: 8px 24px; }
+      .skills > div, .work a { break-inside: avoid; }
+      a { text-decoration: none; }
+    }
+  </style>
+  <script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+</head>
+<body>
+  <div class="bar">
+    <a class="bar__back" href="index.html">← Gerald Ibina</a>
+    <div class="bar__actions">
+      <button class="btn btn--ghost" type="button" onclick="window.print()">Print</button>
+      <a class="btn btn--accent" href="assets/Gerald-Ibina-Resume.pdf" download>
+        Download PDF
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <main class="sheet">
+    <header class="head">
+      <div>
+        <h1>Gerald U. Ibina</h1>
+        <p class="head__role">Full-Stack Web Developer · WordPress &amp; Shopify</p>
+      </div>
+      <div class="contact">
+        <span>Talisay City, Cebu, Philippines</span>
+        <a href="mailto:geraldibina31@gmail.com">geraldibina31@gmail.com</a>
+        <a href="https://www.linkedin.com/in/gerald-ibina/" target="_blank" rel="noopener">linkedin.com/in/gerald-ibina</a>
+        <a href="https://github.com/dlarskie7" target="_blank" rel="noopener">github.com/dlarskie7</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Summary</h2>
+      <p class="summary">
+        Mid-level full-stack web developer with 2+ years of professional experience developing, customizing and maintaining websites,
+        web applications and e-commerce solutions. Specialized in WordPress, WooCommerce, Shopify, PHP, JavaScript and third-party API
+        integrations, with hands-on experience in custom themes and plugins, Google Tag Manager, site migrations, hosting and performance
+        optimization. Actively integrating generative AI tools (Claude, ChatGPT, Gemini, Grok) into development workflows to build faster and smarter.
+      </p>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <div>
+        <article class="job">
+          <div class="job__top">
+            <h3>Freelance Full-Stack Web Developer <span class="job__org">· Self-employed</span></h3>
+            <span class="job__when">Jan 2026 — Present</span>
+          </div>
+          <ul>
+            <li>Develop and maintain custom WordPress and Shopify websites for clients across various industries.</li>
+            <li>Build and customize WordPress themes, plugins, WooCommerce functionality and Shopify storefronts using PHP, JavaScript, HTML, CSS and Elementor.</li>
+            <li>Integrate third-party APIs, payment gateways, tracking tools and automation workflows.</li>
+            <li>Configure Google Tag Manager, Google Analytics 4 and conversion tracking.</li>
+            <li>Manage migrations, hosting environments, domains, DNS, SSL and Cloudflare integrations.</li>
+            <li>Improve website performance, SEO, security and Core Web Vitals.</li>
+            <li>Work directly with clients to gather requirements, provide support and deliver on deadline.</li>
+          </ul>
+        </article>
+        <article class="job">
+          <div class="job__top">
+            <h3>Full-Stack Web Developer <span class="job__org">· Pixel DevCode</span></h3>
+            <span class="job__when">Aug 2024 — Jan 2026</span>
+          </div>
+          <ul>
+            <li>Developed, customized and maintained WordPress and Shopify websites using PHP, JavaScript, HTML5 and CSS3.</li>
+            <li>Built custom themes, plugins, WooCommerce features and Shopify storefronts with Elementor.</li>
+            <li>Set up and configured Google Tag Manager for website tracking and analytics.</li>
+            <li>Managed website migrations, DNS records, SSL certificates, hosting and Cloudflare integrations.</li>
+            <li>Optimized 30+ client websites for performance, security, SEO and Core Web Vitals.</li>
+            <li>Resolved website, server, hosting and email-related technical issues.</li>
+            <li>Collaborated with clients, designers and project managers to deliver on time and within scope.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical expertise</h2>
+      <div class="skills">
+        <div><h3>Frontend</h3><p>HTML5, CSS3, JavaScript, Sass, Bootstrap, jQuery, GSAP</p></div>
+        <div><h3>Backend &amp; CMS</h3><p>PHP, WordPress themes &amp; plugins, ACF, Gutenberg blocks, Shopify Liquid, GoHighLevel</p></div>
+        <div><h3>Frameworks</h3><p>Laravel, React.js, Next.js</p></div>
+        <div><h3>E-commerce</h3><p>WordPress, WooCommerce, Shopify</p></div>
+        <div><h3>APIs &amp; automation</h3><p>REST APIs, webhooks, OAuth 2.0, Zapier, Airtable</p></div>
+        <div><h3>Analytics &amp; SEO</h3><p>GA4, Google Tag Manager, event &amp; conversion tracking, technical &amp; on-page SEO, schema markup</p></div>
+        <div><h3>Performance &amp; security</h3><p>Core Web Vitals, Cloudflare, Turnstile, CDN configuration</p></div>
+        <div><h3>Hosting</h3><p>WP Engine, Kinsta, Cloudways, Pressable, SiteGround, Hostinger, HostGator, DNS, SSL</p></div>
+        <div><h3>Tools</h3><p>Git, GitHub, SSH, SFTP, MySQL, SMTP, Brevo, Contact Form 7</p></div>
+        <div><h3>Page builders &amp; PM</h3><p>Elementor, Divi, Beaver Builder · Asana, ClickUp, Jira, Monday.com</p></div>
+        <div><h3>Generative AI</h3><p>Claude, ChatGPT, Gemini, Grok</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Selected work</h2>
+      <div class="work">
+        <a href="https://lubar.it/" target="_blank" rel="noopener">Lùbar <span>Shopify</span></a>
+        <a href="https://madalinacaminschi.com/" target="_blank" rel="noopener">Madalina Caminschi <span>Shopify</span></a>
+        <a href="https://azpainmed.com/" target="_blank" rel="noopener">AZ Pain Medicine <span>WordPress</span></a>
+        <a href="https://www.rigopest.com/" target="_blank" rel="noopener">Rigo Pest Prevention <span>WordPress</span></a>
+        <a href="https://cleardefensepest.com/" target="_blank" rel="noopener">ClearDefense Pest Control <span>WordPress</span></a>
+        <a href="https://brandleypestcontrol.com/" target="_blank" rel="noopener">Brandley Pest Control <span>WordPress</span></a>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div>
+        <article class="job">
+          <div class="job__top"><h3>BS in Industrial Technology <span class="job__org">· Talisay City College</span></h3><span class="job__when">2024 — Present</span></div>
+        </article>
+        <article class="job">
+          <div class="job__top"><h3>TVL — Computer Programming (Web Development) <span class="job__org">· Voctech Senior High School</span></h3><span class="job__when">2022 — 2024</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>References</h2>
+      <p class="note">Available upon request.</p>
+    </section>
+  </main>
+</body>
+</html>

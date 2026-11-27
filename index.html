@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gerald Ibina — Full-Stack Web Developer, Cebu</title>
+  <meta name="description" content="Gerald Ibina builds and maintains WordPress and Shopify sites for businesses in the US and Europe — custom themes, plugins, storefronts, tracking and performance work.">
+  <meta property="og:title" content="Gerald Ibina — Full-Stack Web Developer">
+  <meta property="og:description" content="WordPress and Shopify development from Cebu, Philippines.">
+  <meta property="og:type" content="website">
+  <!-- Social previews need full URLs. Update these if you move to a custom domain. -->
+  <meta property="og:url" content="https://dlarskie7.github.io/geraldibinaportfolio/">
+  <meta property="og:image" content="https://dlarskie7.github.io/geraldibinaportfolio/assets/work/azpainmed.webp">
+  <meta name="theme-color" content="#F2F2EE" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0C0C0C" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Fragment+Mono&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    document.documentElement.classList.add('js');
+    try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top" id="top">
+    <div class="wrap top__row">
+      <a class="brand" href="#top">Gerald Ibina</a>
+
+      <nav class="top__nav" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#experience">Experience</a>
+        <a href="resume.html">Résumé</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="top__tools">
+        <button class="tool js-cmdk-open" type="button" aria-label="Open quick menu" aria-haspopup="dialog"><span class="js-kbd">Ctrl K</span></button>
+        <button class="tool js-theme" type="button" aria-label="Switch colour theme"><span class="js-theme-label">Dark</span></button>
+        <button class="tool tool--menu js-menu" type="button" aria-expanded="false" aria-controls="sheet">Menu</button>
+      </div>
+    </div>
+
+    <nav class="sheet" id="sheet" aria-label="Mobile" hidden>
+      <a href="#work">Work</a>
+      <a href="#capabilities">Capabilities</a>
+      <a href="#experience">Experience</a>
+      <a href="resume.html">Résumé</a>
+      <a href="#contact">Contact</a>
+      <p class="sheet__ext">
+        <a href="https://www.linkedin.com/in/gerald-ibina/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://github.com/dlarskie7" target="_blank" rel="noopener">GitHub ↗</a>
+      </p>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ================= INTRO ================= -->
+    <section class="intro wrap" aria-label="Introduction">
+      <div class="intro__main">
+        <h1 class="intro__lede">
+          I'm Gerald, a full-stack web developer in Cebu, Philippines. I build and look after
+          <a href="#work" class="js-filter-link" data-filter="wordpress">WordPress</a> and
+          <a href="#work" class="js-filter-link" data-filter="shopify">Shopify</a> sites for businesses
+          in the US and Europe — custom themes and plugins, storefronts, tracking, migrations, and the
+          fixes that keep them fast.
+        </h1>
+
+        <div class="intro__actions">
+          <a class="button" href="#work">See selected work <span aria-hidden="true">↓</span></a>
+          <a class="textlink" href="resume.html">Résumé <span aria-hidden="true">↗</span></a>
+          <a class="textlink" href="mailto:geraldibina31@gmail.com?subject=Project%20inquiry">Email <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <aside class="spec" aria-label="At a glance">
+        <dl>
+          <div><dt>Based in</dt><dd>Talisay City, Cebu, PH</dd></div>
+          <div><dt>Local time</dt><dd><time class="js-clock">—</time> <span class="muted">GMT+8</span></dd></div>
+          <div><dt>Currently</dt><dd><span class="dot" aria-hidden="true"></span>Freelance — open to new projects</dd></div>
+          <div><dt>Previously</dt><dd>Pixel DevCode, 2024–2026</dd></div>
+          <div><dt>Core stack</dt><dd>WordPress, WooCommerce, Shopify Liquid, PHP, JavaScript</dd></div>
+          <div><dt>Track record</dt><dd>2+ years · 30+ client sites optimized</dd></div>
+          <div><dt>Elsewhere</dt><dd>
+            <a href="https://www.linkedin.com/in/gerald-ibina/" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a href="https://github.com/dlarskie7" target="_blank" rel="noopener">GitHub ↗</a>
+          </dd></div>
+        </dl>
+      </aside>
+    </section>
+
+    <!-- ================= WORK ================= -->
+    <section id="work" aria-labelledby="work-title">
+      <header class="shead wrap">
+        <h2 id="work-title">Selected work</h2>
+        <div class="shead__side">
+          <div class="filters" role="group" aria-label="Filter by platform">
+            <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All <span>6</span></button>
+            <button type="button" class="filter" data-filter="shopify" aria-pressed="false">Shopify <span>2</span></button>
+            <button type="button" class="filter" data-filter="wordpress" aria-pressed="false">WordPress <span>4</span></button>
+          </div>
+        </div>
+      </header>
+
+      <div class="wrap">
+        <div class="index__cols mono" aria-hidden="true">
+          <span>No.</span><span>Client</span><span>Platform</span><span>Sector</span><span>Location</span><span class="index__hint">Click to open</span>
+        </div>
+
+        <ol class="index js-index">
+          <li class="row" data-tags="shopify" data-peek="assets/work/lubar.webp">
+            <button class="row__head" type="button" aria-expanded="false" aria-controls="p-lubar">
+              <span class="row__no mono">01</span>
+              <span class="row__name">Lùbar<span class="row__meta mono">Shopify · Restaurant &amp; bar · Milan</span></span>
+              <span class="row__cell mono">Shopify</span>
+              <span class="row__cell mono">Restaurant &amp; bar</span>
+              <span class="row__cell mono">Milan, IT</span>
+              <span class="row__icon" aria-hidden="true"></span>
+            </button>
+            <div class="row__panel" id="p-lubar">
+              <div class="row__inner">
+                <a class="frame" href="https://lubar.it/" target="_blank" rel="noopener" aria-label="Open lubar.it in a new tab">
+                  <span class="frame__bar mono"><span>lubar.it</span><span aria-hidden="true">↗</span></span>
+                  <span class="frame__view"><img class="frame__img" data-src="assets/work/lubar.webp" alt="Lùbar homepage: full-screen video hero with booking and events entry points" width="1440" height="900"></span>
+                </a>
+                <div class="row__info">
+                  <p>A bilingual site for a Milan restaurant and bar. Video carries the mood; table bookings, private events (Officine Lùbar) and an online shop sit one click away.</p>
+                  <dl class="facts mono">
+                    <div><dt>Platform</dt><dd>Shopify</dd></div>
+                    <div><dt>Languages</dt><dd>Italian, English</dd></div>
+                  </dl>
+                  <a class="textlink" href="https://lubar.it/" target="_blank" rel="noopener">Visit lubar.it ↗</a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li class="row" data-tags="shopify" data-peek="assets/work/madalina.webp">
+            <button class="row__head" type="button" aria-expanded="false" aria-controls="p-madalina">
+              <span class="row__no mono">02</span>
+              <span class="row__name">Madalina Caminschi<span class="row__meta mono">Shopify · Fashion · Europe</span></span>
+              <span class="row__cell mono">Shopify</span>
+              <span class="row__cell mono">Fashion e-commerce</span>
+              <span class="row__cell mono">Europe</span>
+              <span class="row__icon" aria-hidden="true"></span>
+            </button>
+            <div class="row__panel" id="p-madalina">
+              <div class="row__inner">
+                <a class="frame" href="https://madalinacaminschi.com/" target="_blank" rel="noopener" aria-label="Open madalinacaminschi.com in a new tab">
+                  <span class="frame__bar mono"><span>madalinacaminschi.com</span><span aria-hidden="true">↗</span></span>
+                  <span class="frame__view"><img class="frame__img" data-src="assets/work/madalina.webp" alt="Madalina Caminschi storefront: editorial campaign image with shop navigation" width="1440" height="900"></span>
+                </a>
+                <div class="row__info">
+                  <p>Storefront for a womenswear label. Editorial imagery leads, with collections, gift edits and signature pieces underneath, and shopping in English and Italian.</p>
+                  <dl class="facts mono">
+                    <div><dt>Platform</dt><dd>Shopify</dd></div>
+                    <div><dt>Languages</dt><dd>English, Italian</dd></div>
+                  </dl>
+                  <a class="textlink" href="https://madalinacaminschi.com/" target="_blank" rel="noopener">Visit madalinacaminschi.com ↗</a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li class="row" data-tags="wordpress" data-peek="assets/work/azpainmed.webp">
+            <button class="row__head" type="button" aria-expanded="false" aria-controls="p-azpain">
+              <span class="row__no mono">03</span>
+              <span class="row__name">AZ Pain Medicine<span class="row__meta mono">WordPress · Healthcare · Phoenix</span></span>
+              <span class="row__cell mono">WordPress</span>
+              <span class="row__cell mono">Healthcare</span>
+              <span class="row__cell mono">Phoenix, AZ</span>
+              <span class="row__icon" aria-hidden="true"></span>
+            </button>
+            <div class="row__panel" id="p-azpain">
+              <div class="row__inner">
+                <a class="frame" href="https://azpainmed.com/" target="_blank" rel="noopener" aria-label="Open azpainmed.com in a new tab">
+                  <span class="frame__bar mono"><span>azpainmed.com</span><span aria-hidden="true">↗</span></span>
+                  <span class="frame__view"><img class="frame__img" data-src="assets/work/azpainmed-full.webp" alt="AZ Pain Medicine homepage, full length" width="1440" height="4600"></span>
+                </a>
+                <div class="row__info">
+                  <p>A pain clinic site written for patients, not doctors: treatment pages, the care team, and three ways to request a visit (online form, Zocdoc or phone).</p>
+                  <dl class="facts mono">
+                    <div><dt>Platform</dt><dd>WordPress</dd></div>
+                    <div><dt>Goal</dt><dd>Visit requests</dd></div>
+                  </dl>
+                  <a class="textlink" href="https://azpainmed.com/" target="_blank" rel="noopener">Visit azpainmed.com ↗</a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li class="row" data-tags="wordpress" data-peek="assets/work/rigopest.webp">
+            <button class="row__head" type="button" aria-expanded="false" aria-controls="p-rigo">
+              <span class="row__no mono">04</span>
+              <span class="row__name">Rigo Pest Prevention<span class="row__meta mono">WordPress · Local service · Tucson</span></span>
+              <span class="row__cell mono">WordPress</span>
+              <span class="row__cell mono">Local service</span>
+              <span class="row__cell mono">Tucson, AZ</span>
+              <span class="row__icon" aria-hidden="true"></span>
+            </button>
+            <div class="row__panel" id="p-rigo">
+              <div class="row__inner">
+                <a class="frame" href="https://www.rigopest.com/" target="_blank" rel="noopener" aria-label="Open rigopest.com in a new tab">
+                  <span class="frame__bar mono"><span>rigopest.com</span><span aria-hidden="true">↗</span></span>
+                  <span class="frame__view"><img class="frame__img" data-src="assets/work/rigopest-full.webp" alt="Rigo Pest Prevention homepage, full length" width="1440" height="4600"></span>
+                </a>
+                <div class="row__info">
+                  <p>A lead-generation site built around the phone call: reviews and awards up front, service and area pages for local search, and a call button on every screen.</p>
+                  <dl class="facts mono">
+                    <div><dt>Platform</dt><dd>WordPress</dd></div>
+                    <div><dt>Goal</dt><dd>Calls &amp; quote requests</dd></div>
+                  </dl>
+                  <a class="textlink" href="https://www.rigopest.com/" target="_blank" rel="noopener">Visit rigopest.com ↗</a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li class="row" data-tags="wordpress" data-peek="assets/work/cleardefense.webp">
+            <button class="row__head" type="button" aria-expanded="false" aria-controls="p-clear">
+              <span class="row__no mono">05</span>
+              <span class="row__name">ClearDefense Pest Control<span class="row__meta mono">WordPress · Local service · Multi-office</span></span>
+              <span class="row__cell mono">WordPress</span>
+              <span class="row__cell mono">Local service</span>
+              <span class="row__cell mono">Multi-office, US</span>
+              <span class="row__icon" aria-hidden="true"></span>
+            </button>
+            <div class="row__panel" id="p-clear">
+              <div class="row__inner">
+                <a class="frame" href="https://cleardefensepest.com/" target="_blank" rel="noopener" aria-label="Open cleardefensepest.com in a new tab">
+                  <span class="frame__bar mono"><span>cleardefensepest.com</span><span aria-hidden="true">↗</span></span>
+                  <span class="frame__view"><img class="frame__img" data-src="assets/work/cleardefense-full.webp" alt="ClearDefense Pest Control homepage, full length" width="1440" height="4600"></span>
+                </a>
+                <div class="row__info">
+                  <p>A dark, high-contrast brand site for a pest company with several offices: per-office pages, service areas, residential plans and a free-quote flow.</p>
+                  <dl class="facts mono">
+                    <div><dt>Platform</dt><dd>WordPress</dd></div>
+                    <div><dt>Goal</dt><dd>Calls &amp; quote requests</dd></div>
+                  </dl>
+                  <a class="textlink" href="https://cleardefensepest.com/" target="_blank" rel="noopener">Visit cleardefensepest.com ↗</a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li class="row" data-tags="wordpress" data-peek="assets/work/brandley.webp">
+            <button class="row__head" type="button" aria-expanded="false" aria-controls="p-brandley">
+              <span class="row__no mono">06</span>
+              <span class="row__name">Brandley Pest Control<span class="row__meta mono">WordPress · Local service · Oklahoma</span></span>
+              <span class="row__cell mono">WordPress</span>
+              <span class="row__cell mono">Local service</span>
+              <span class="row__cell mono">Oklahoma</span>
+              <span class="row__icon" aria-hidden="true"></span>
+            </button>
+            <div class="row__panel" id="p-brandley">
+              <div class="row__inner">
+                <a class="frame" href="https://brandleypestcontrol.com/" target="_blank" rel="noopener" aria-label="Open brandleypestcontrol.com in a new tab">
+                  <span class="frame__bar mono"><span>brandleypestcontrol.com</span><span aria-hidden="true">↗</span></span>
+                  <span class="frame__view"><img class="frame__img" data-src="assets/work/brandley-full.webp" alt="Brandley Pest Control homepage, full length" width="1440" height="4600"></span>
+                </a>
+                <div class="row__info">
+                  <p>A content-heavy local site covering pest control, wildlife removal and lawn care, with a pest library and blog that give it more pages to rank for.</p>
+                  <dl class="facts mono">
+                    <div><dt>Platform</dt><dd>WordPress</dd></div>
+                    <div><dt>Goal</dt><dd>Local search &amp; calls</dd></div>
+                  </dl>
+                  <a class="textlink" href="https://brandleypestcontrol.com/" target="_blank" rel="noopener">Visit brandleypestcontrol.com ↗</a>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= CAPABILITIES ================= -->
+    <section id="capabilities" aria-labelledby="cap-title">
+      <header class="shead wrap">
+        <h2 id="cap-title">Capabilities</h2>
+        <p class="shead__side mono">What clients hire me for</p>
+      </header>
+
+      <div class="wrap">
+        <div class="cap rv">
+          <h3>WordPress</h3>
+          <p>Custom themes and plugins built to be edited by the people who own the site. WooCommerce stores, ACF and Gutenberg blocks, and Elementor, Divi or Beaver Builder when the project calls for a builder.</p>
+          <p class="cap__tools mono">PHP · ACF · Gutenberg · WooCommerce · Elementor · Divi · Beaver Builder</p>
+        </div>
+        <div class="cap rv">
+          <h3>Shopify</h3>
+          <p>Theme customization and Liquid development for brands that need the storefront to match the product, including multilingual stores.</p>
+          <p class="cap__tools mono">Liquid · Theme development · Multilingual</p>
+        </div>
+        <div class="cap rv">
+          <h3>Speed &amp; search</h3>
+          <p>Core Web Vitals work, caching and CDN setup, and technical SEO: structured data, sitemaps and meta. At Pixel DevCode I did this across 30+ client sites.</p>
+          <p class="cap__tools mono">Core Web Vitals · Cloudflare · Schema · XML sitemaps</p>
+        </div>
+        <div class="cap rv">
+          <h3>Tracking &amp; integrations</h3>
+          <p>GA4 and Tag Manager set up so conversions are actually counted. REST APIs, webhooks and OAuth, payment gateways, and automations between the tools a business already uses.</p>
+          <p class="cap__tools mono">GA4 · GTM · REST · Webhooks · OAuth 2.0 · Zapier · Airtable · GoHighLevel</p>
+        </div>
+        <div class="cap rv">
+          <h3>Hosting &amp; migrations</h3>
+          <p>Moving sites between hosts without downtime, plus DNS, SSL, email deliverability and the server problems that land in the inbox at the worst time.</p>
+          <p class="cap__tools mono">WP Engine · Kinsta · Cloudways · SiteGround · Pressable · DNS · SSL · SMTP</p>
+        </div>
+        <div class="cap rv">
+          <h3>Also comfortable with</h3>
+          <p>Laravel, React and Next.js when a project needs more than a CMS; MySQL, Git and GSAP day to day.</p>
+          <p class="cap__tools mono">Laravel · React · Next.js · MySQL · Git · GSAP</p>
+        </div>
+        <div class="cap cap--ai rv">
+          <h3>AI in the workflow</h3>
+          <p>I use these assistants for prototyping, debugging and first drafts. Every line still gets read, tested and owned by me before it ships.</p>
+          <ul class="ai" aria-label="AI tools I use">
+            <li><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.102.0/icons/claude-color.svg" alt="" width="22" height="22" loading="lazy">Claude</li>
+            <li><img class="is-mono" src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.102.0/icons/openai.svg" alt="" width="22" height="22" loading="lazy">ChatGPT</li>
+            <li><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.102.0/icons/gemini-color.svg" alt="" width="22" height="22" loading="lazy">Gemini</li>
+            <li><img class="is-mono" src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.102.0/icons/grok.svg" alt="" width="22" height="22" loading="lazy">Grok</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section id="experience" aria-labelledby="xp-title">
+      <header class="shead wrap">
+        <h2 id="xp-title">Experience</h2>
+        <a class="shead__side mono" href="resume.html">Full résumé ↗</a>
+      </header>
+
+      <div class="wrap">
+        <div class="xp rv">
+          <p class="xp__when mono">Jan 2026 — now</p>
+          <div><h3>Freelance full-stack developer</h3><p class="xp__org">Self-employed</p></div>
+          <p class="xp__note">WordPress and Shopify builds for clients in several industries: themes, plugins, WooCommerce, API and payment integrations, tracking, migrations and performance work. I deal with clients directly, from requirements to support.</p>
+        </div>
+        <div class="xp rv">
+          <p class="xp__when mono">Aug 2024 — Jan 2026</p>
+          <div><h3>Full-stack web developer</h3><p class="xp__org">Pixel DevCode</p></div>
+          <p class="xp__note">Built and maintained client sites on WordPress and Shopify, set up Tag Manager tracking, ran migrations, DNS, SSL and Cloudflare, and optimized 30+ sites for speed, security, SEO and Core Web Vitals.</p>
+        </div>
+        <div class="xp rv">
+          <p class="xp__when mono">2024 — now</p>
+          <div><h3>BS Industrial Technology</h3><p class="xp__org">Talisay City College</p></div>
+          <p class="xp__note muted">In progress, alongside work.</p>
+        </div>
+        <div class="xp rv">
+          <p class="xp__when mono">2022 — 2024</p>
+          <div><h3>TVL — Computer Programming</h3><p class="xp__org">Voctech Senior High School</p></div>
+          <p class="xp__note muted">Web development track.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" aria-labelledby="contact-title">
+      <header class="shead wrap">
+        <h2 id="contact-title">Contact</h2>
+        <p class="shead__side mono">Email is fastest</p>
+      </header>
+
+      <div class="wrap contact">
+        <p class="contact__lead rv">Have a site that needs building, fixing or speeding up? Tell me what's going on.</p>
+        <div class="contact__mail rv">
+          <a class="contact__email" href="mailto:geraldibina31@gmail.com?subject=Project%20inquiry">geraldibina31@gmail.com</a>
+          <button class="tool tool--copy js-copy" type="button"><span class="js-copy-label">Copy address</span></button>
+        </div>
+        <dl class="contact__facts rv">
+          <div><dt class="mono">Time zone</dt><dd>GMT+8. My mornings overlap with US evenings; my afternoons with European mornings.</dd></div>
+          <div><dt class="mono">Profiles</dt><dd>
+            <a class="textlink" href="https://www.linkedin.com/in/gerald-ibina/" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a class="textlink" href="https://github.com/dlarskie7" target="_blank" rel="noopener">GitHub ↗</a>
+            <a class="textlink" href="resume.html">Résumé ↗</a>
+          </dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="colophon wrap">
+    <p>© <span class="js-year">2026</span> Gerald Ibina</p>
+    <p class="colophon__perf" aria-live="polite">First load of this page: <span class="js-perf-size">—</span>, ready in <span class="js-perf-time">—</span>. Measured in your browser just now.</p>
+    <p>Plain HTML, CSS and JavaScript. No framework, no page builder. Set in Archivo and Fragment Mono.</p>
+  </footer>
+
+  <!-- Hover preview (desktop) -->
+  <div class="peek" aria-hidden="true"><img alt="" width="1440" height="900"></div>
+
+  <!-- Quick menu -->
+  <dialog class="cmdk" aria-label="Quick menu">
+    <div class="cmdk__field">
+      <span class="mono" aria-hidden="true">›</span>
+      <input class="cmdk__input" type="text" placeholder="Jump to a section, project or link…" aria-label="Search" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="cmdk-list">
+      <kbd>Esc</kbd>
+    </div>
+    <ul class="cmdk__list" id="cmdk-list" role="listbox"></ul>
+  </dialog>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Gerald Ibina",
+    "jobTitle": "Full-Stack Web Developer",
+    "email": "mailto:geraldibina31@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Talisay City", "addressRegion": "Cebu", "addressCountry": "PH" },
+    "sameAs": ["https://www.linkedin.com/in/gerald-ibina/", "https://github.com/dlarskie7"],
+    "knowsAbout": ["WordPress", "Shopify", "WooCommerce", "PHP", "JavaScript", "Technical SEO"]
+  }
+  </script>
+  <script src="script.js" defer></script>
+</body>
+</html>
