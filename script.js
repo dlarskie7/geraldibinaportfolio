@@ -16,6 +16,7 @@
   const syncTheme = () => {
     const t = theme();
     $$('.js-theme-label').forEach((l) => { l.textContent = t === 'dark' ? 'Light' : 'Dark'; });
+    $$('.js-theme').forEach((b) => { b.dataset.mode = t; b.setAttribute('aria-label', t === 'dark' ? 'Switch to light theme' : 'Switch to dark theme'); });
     $$('meta[name="theme-color"]').forEach((m) => m.setAttribute('content', t === 'dark' ? '#0C0C0C' : '#F2F2EE'));
   };
   const toggleTheme = () => {
@@ -32,7 +33,8 @@
   const sheet = $('#sheet');
   const setSheet = (open) => {
     menuBtn.setAttribute('aria-expanded', String(open));
-    menuBtn.textContent = open ? 'Close' : 'Menu';
+    $('.js-menu-label', menuBtn).textContent = open ? 'Close' : 'Menu';
+    $('.js-menu-ico', menuBtn).setAttribute('href', open ? '#i-close' : '#i-menu');
     sheet.hidden = !open;
     root.classList.toggle('menu-open', open); // lock page scroll behind the full-screen menu
     syncDock();
