@@ -170,14 +170,7 @@ kbd { font-family: var(--m); font-size: .7rem; padding: 2px 6px; border: 1px sol
   transition: background-size .3s var(--ease);
 }
 .intro__lede a:hover { background-size: 100% 100%; }
-.intro__sub {
-  margin-top: clamp(20px, 2.4vw, 32px); max-width: 54ch;
-  font-size: clamp(1.05rem, 1.35vw, 1.28rem); line-height: 1.55; color: var(--ink-2); text-wrap: pretty;
-}
 .nw { white-space: nowrap; }
-.ai-word { white-space: nowrap; color: var(--ink); font-weight: 560; }
-.ai-word img { display: inline-block; width: 1.05em; height: 1.05em; margin-right: .32em; vertical-align: -.16em; }
-.ai-word img.is-mono { filter: invert(var(--mono-invert)); }
 .intro__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; margin-top: 40px; }
 
 .spec { grid-column: 9 / 13; border-top: 1px solid var(--rule); }
@@ -191,9 +184,8 @@ kbd { font-family: var(--m); font-size: .7rem; padding: 2px 6px; border: 1px sol
 .dot { display: inline-block; width: 7px; height: 7px; margin-right: 8px; background: #19B36B; vertical-align: .1em; }
 
 /* Intro load sequence */
-.js .intro__lede, .js .intro__sub, .js .intro__actions, .js .spec { opacity: 0; transform: translateY(14px); animation: rise .9s var(--ease) forwards; }
-.js .intro__sub { animation-delay: .08s; }
-.js .intro__actions { animation-delay: .14s; }
+.js .intro__lede, .js .intro__actions, .js .spec { opacity: 0; transform: translateY(14px); animation: rise .9s var(--ease) forwards; }
+.js .intro__actions { animation-delay: .12s; }
 .js .spec { animation-delay: .22s; }
 @keyframes rise { to { opacity: 1; transform: none; } }
 
@@ -460,7 +452,7 @@ a.shead__side:hover { color: var(--signal); }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
-  .js .intro__lede, .js .intro__sub, .js .intro__actions, .js .spec, .js .rv { opacity: 1; transform: none; }
+  .js .intro__lede, .js .intro__actions, .js .spec, .js .rv { opacity: 1; transform: none; }
 }
 
 @media print {
