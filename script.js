@@ -34,19 +34,28 @@
     menuBtn.setAttribute('aria-expanded', String(open));
     menuBtn.textContent = open ? 'Close' : 'Menu';
     sheet.hidden = !open;
+    root.classList.toggle('menu-open', open); // lock page scroll behind the full-screen menu
+    syncDock();
   };
   menuBtn.addEventListener('click', () => setSheet(sheet.hidden));
   $$('a', sheet).forEach((a) => a.addEventListener('click', () => setSheet(false)));
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !sheet.hidden) setSheet(false); });
 
   /* ---------- Current section in nav ---------- */
-  const navLinks = $$('.top__nav a').filter((a) => a.getAttribute('href').startsWith('#'));
+  const navLinks = $$('.top__nav a, .sheet__list a').filter((a) => a.getAttribute('href').startsWith('#'));
   const navObs = new IntersectionObserver((entries) => {
     entries.forEach((e) => {
       if (e.isIntersecting) navLinks.forEach((a) => a.classList.toggle('is-current', a.getAttribute('href') === `#${e.target.id}`));
     });
   }, { rootMargin: '-40% 0px -55% 0px' });
-  navLinks.forEach((a) => { const s = $(a.getAttribute('href')); if (s) navObs.observe(s); });
+  [...new Set(navLinks.map((a) => a.getAttribute('href')))].forEach((h) => { const s = $(h); if (s) navObs.observe(s); });
+
+  /* ---------- Mobile contact dock: shown between the intro and the Contact section ---------- */
+  const dock = $('.dock');
+  let pastIntro = false, atContact = false;
+  function syncDock() { dock?.classList.toggle('is-on', pastIntro && !atContact && sheet.hidden); }
+  new IntersectionObserver(([e]) => { pastIntro = !e.isIntersecting && e.boundingClientRect.top < 0; syncDock(); }).observe($('.intro'));
+  new IntersectionObserver(([e]) => { atContact = e.isIntersecting; syncDock(); }, { rootMargin: '0px 0px -20% 0px' }).observe($('#contact'));
   addEventListener('scroll', () => { if (scrollY < 200) navLinks.forEach((a) => a.classList.remove('is-current')); }, { passive: true });
 
   /* ---------- Reveal ---------- */
@@ -69,7 +78,7 @@
   const measure = (row) => {
     const view = $('.frame__view', row);
     const img = $('.frame__img', row);
-    if (!view.clientWidth) return;
+    if (!view || !img || !view.clientWidth) return; // private systems have no screenshot
     const ratio = (img.naturalHeight || +img.getAttribute('height')) / (img.naturalWidth || +img.getAttribute('width'));
     const overflow = view.clientWidth * ratio - view.clientHeight;
     const scrollable = overflow > 40 && !reduceMotion;
@@ -82,6 +91,7 @@
     $('.row__head', row).setAttribute('aria-expanded', String(open));
     if (open) {
       const img = loadShot(row);
+      if (!img) return;
       requestAnimationFrame(() => measure(row));
       img.addEventListener('load', () => measure(row), { once: true });
     }
@@ -89,7 +99,7 @@
   // Full-page screenshots are heavy, so they load only when a project is hovered or opened.
   const loadShot = (row) => {
     const img = $('.frame__img', row);
-    if (img.dataset.src && !img.getAttribute('src')) img.src = img.dataset.src;
+    if (img && img.dataset.src && !img.getAttribute('src')) img.src = img.dataset.src;
     return img;
   };
   rows.forEach((row) => $('.row__head', row).addEventListener('pointerenter', () => loadShot(row), { once: true }));
@@ -108,12 +118,13 @@
   });
   addEventListener('resize', () => rows.filter((r) => r.classList.contains('is-open')).forEach(measure));
   // Touch screens have no hover preview, so show the first project straight away.
-  if (!finePointer) setRow(rows[0], true);
+  // (On touch screens each row shows a thumbnail, so all rows start closed.)
 
   /* ---------- Filters ---------- */
   const filters = $$('.filter');
   const applyFilter = (f) => {
     filters.forEach((b) => { const on = b.dataset.filter === f; b.classList.toggle('is-active', on); b.setAttribute('aria-pressed', String(on)); });
+    $('.filter.is-active')?.scrollIntoView({ block: 'nearest', inline: 'nearest' }); // keep the chip visible when the row scrolls sideways
     let firstVisible = null;
     rows.forEach((r) => {
       r.hidden = f !== 'all' && !r.dataset.tags.split(' ').includes(f);
@@ -142,10 +153,10 @@
     rows.forEach((row) => {
       const head = $('.row__head', row);
       head.addEventListener('pointerenter', (e) => {
-        if (row.classList.contains('is-open')) return;
+        if (row.classList.contains('is-open') || !row.dataset.peek) return;
         if (!peeking) { tx = px = e.clientX; ty = py = e.clientY; }
         peekImg.src = row.dataset.peek;
-        peeking = true; peek.classList.add('is-on');
+        peeking = true; peek.classList.add('is-on', 'has-img');
         if (!raf) raf = requestAnimationFrame(loop);
       });
       head.addEventListener('pointermove', (e) => { px = e.clientX; py = e.clientY; });
@@ -177,8 +188,9 @@
     { group: 'Sections', label: 'Contact', hint: '#contact', run: scrollToEl('#contact') },
     ...rows.map((r) => ({
       group: 'Projects', label: $('.row__name', r).firstChild.textContent.trim(),
-      hint: $('.frame__bar span', r).textContent, keywords: r.dataset.tags, run: openProject(r),
+      hint: $('.frame__bar span', r)?.textContent || 'private system', keywords: r.dataset.tags, run: openProject(r),
     })),
+    { group: 'Filter', label: 'Only custom systems', hint: 'filter', run: () => { applyFilter('custom'); scrollToEl('#work')(); } },
     { group: 'Filter', label: 'Only Shopify projects', hint: 'filter', run: () => { applyFilter('shopify'); scrollToEl('#work')(); } },
     { group: 'Filter', label: 'Only WordPress projects', hint: 'filter', run: () => { applyFilter('wordpress'); scrollToEl('#work')(); } },
     { group: 'Links', label: 'Résumé', hint: 'resume.html', run: () => { location.href = 'resume.html'; } },

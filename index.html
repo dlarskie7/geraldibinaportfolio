@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Gerald Ibina — Full-Stack Web Developer, Cebu</title>
-  <meta name="description" content="Gerald Ibina builds and maintains WordPress and Shopify sites for businesses in the US and Europe — custom themes, plugins, storefronts, tracking and performance work.">
+  <meta name="description" content="Gerald Ibina is a full-stack web developer in Cebu, Philippines, building custom business systems (POS, booking, CRM) and WordPress and Shopify sites.">
   <meta property="og:title" content="Gerald Ibina — Full-Stack Web Developer">
-  <meta property="og:description" content="WordPress and Shopify development from Cebu, Philippines.">
+  <meta property="og:description" content="Custom business systems, WordPress and Shopify, from Cebu, Philippines.">
   <meta property="og:type" content="website">
   <!-- Social previews need full URLs. Update these if you move to a custom domain. -->
   <meta property="og:url" content="https://dlarskie7.github.io/geraldibinaportfolio/">
@@ -46,19 +46,26 @@
         <button class="tool tool--menu js-menu" type="button" aria-expanded="false" aria-controls="sheet">Menu</button>
       </div>
     </div>
-
-    <nav class="sheet" id="sheet" aria-label="Mobile" hidden>
-      <a href="#work">Work</a>
-      <a href="#capabilities">Capabilities</a>
-      <a href="#experience">Experience</a>
-      <a href="resume.html">Résumé</a>
-      <a href="#contact">Contact</a>
-      <p class="sheet__ext">
-        <a href="https://www.linkedin.com/in/gerald-ibina/" target="_blank" rel="noopener">LinkedIn ↗</a>
-        <a href="https://github.com/dlarskie7" target="_blank" rel="noopener">GitHub ↗</a>
-      </p>
-    </nav>
   </header>
+
+  <!-- Outside the header on purpose: the header's backdrop-filter would trap a fixed child -->
+  <nav class="sheet" id="sheet" aria-label="Mobile" hidden>
+      <ol class="sheet__list">
+        <li><a href="#work"><span class="mono">01</span>Work</a></li>
+        <li><a href="#capabilities"><span class="mono">02</span>Capabilities</a></li>
+        <li><a href="#experience"><span class="mono">03</span>Experience</a></li>
+        <li><a href="#education"><span class="mono">04</span>Education</a></li>
+        <li><a href="#contact"><span class="mono">05</span>Contact</a></li>
+      </ol>
+      <div class="sheet__foot">
+        <a class="button" href="mailto:geraldibina31@gmail.com?subject=Project%20inquiry">Email Gerald <span aria-hidden="true">↗</span></a>
+        <p class="sheet__ext mono">
+          <a href="resume.html">Résumé ↗</a>
+          <a href="https://www.linkedin.com/in/gerald-ibina/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://github.com/dlarskie7" target="_blank" rel="noopener">GitHub ↗</a>
+        </p>
+      </div>
+  </nav>
 
   <main id="main">
 
@@ -66,11 +73,12 @@
     <section class="intro wrap" aria-label="Introduction">
       <div class="intro__main">
         <h1 class="intro__lede">
-          I'm Gerald, a full-stack web developer in Cebu, Philippines. I build and look after
+          I'm Gerald, a full-stack web developer in Cebu, Philippines. I build
+          <a href="#work" class="js-filter-link" data-filter="custom">custom business systems</a> —
+          point-of-sale, booking, CRM — and the
           <a href="#work" class="js-filter-link" data-filter="wordpress">WordPress</a> and
-          <a href="#work" class="js-filter-link" data-filter="shopify">Shopify</a> sites for businesses
-          in the US and Europe — custom themes and plugins, storefronts, tracking, migrations, and the
-          fixes that keep them fast.
+          <a href="#work" class="js-filter-link" data-filter="shopify">Shopify</a> sites my clients in the
+          US and Europe run on, plus the tracking, migrations and fixes that keep them fast.
         </h1>
 
         <div class="intro__actions">
@@ -85,10 +93,10 @@
           <div><dt>Based in</dt><dd>Talisay City, Cebu, PH</dd></div>
           <div><dt>Local time</dt><dd><time class="js-clock">—</time> <span class="muted">GMT+8</span></dd></div>
           <div><dt>Currently</dt><dd><span class="dot" aria-hidden="true"></span>Freelance — open to new projects</dd></div>
-          <div><dt>Previously</dt><dd>Pixel DevCode, 2024–2026</dd></div>
-          <div><dt>Core stack</dt><dd>WordPress, WooCommerce, Shopify Liquid, PHP, JavaScript</dd></div>
+          <div><dt>I build</dt><dd>Custom systems (POS, booking, CRM), WordPress and Shopify sites</dd></div>
           <div><dt>AI tooling</dt><dd>Claude via MCP &amp; SSH, prompt and loop engineering</dd></div>
-          <div><dt>Track record</dt><dd>2+ years · 30+ client sites optimized</dd></div>
+          <div><dt>Track record</dt><dd>2+ years · 30+ client sites optimized · ex-Pixel DevCode</dd></div>
+          <div><dt>Certified</dt><dd>TESDA NC II, Computer Systems Servicing</dd></div>
           <div><dt>Elsewhere</dt><dd>
             <a href="https://www.linkedin.com/in/gerald-ibina/" target="_blank" rel="noopener">LinkedIn ↗</a>
             <a href="https://github.com/dlarskie7" target="_blank" rel="noopener">GitHub ↗</a>
@@ -102,8 +110,9 @@
       <header class="shead wrap">
         <h2 id="work-title">Selected work</h2>
         <div class="shead__side">
-          <div class="filters" role="group" aria-label="Filter by platform">
-            <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All <span>6</span></button>
+          <div class="filters" role="group" aria-label="Filter by type">
+            <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All <span>9</span></button>
+            <button type="button" class="filter" data-filter="custom" aria-pressed="false">Custom <span>3</span></button>
             <button type="button" class="filter" data-filter="shopify" aria-pressed="false">Shopify <span>2</span></button>
             <button type="button" class="filter" data-filter="wordpress" aria-pressed="false">WordPress <span>4</span></button>
           </div>
@@ -116,9 +125,82 @@
         </div>
 
         <ol class="index js-index">
-          <li class="row" data-tags="shopify" data-peek="assets/work/lubar.webp">
-            <button class="row__head" type="button" aria-expanded="false" aria-controls="p-lubar">
+          <li class="row row--private" data-tags="custom">
+            <button class="row__head" type="button" aria-expanded="false" aria-controls="p-pos">
               <span class="row__no mono">01</span>
+              <span class="row__thumb row__thumb--private mono" aria-hidden="true">POS</span>
+              <span class="row__name">Point-of-sale system<span class="row__meta mono">Custom build · Point of sale · Private</span></span>
+              <span class="row__cell mono">Custom build</span>
+              <span class="row__cell mono">Point of sale</span>
+              <span class="row__cell mono">Private client</span>
+              <span class="row__icon" aria-hidden="true"></span>
+            </button>
+            <div class="row__panel" id="p-pos">
+              <div class="row__inner">
+                <div class="row__info">
+                  <p>A point-of-sale system built from scratch for a client, shaped around how they actually sell instead of bending an off-the-shelf tool to fit.</p>
+                  <dl class="facts mono">
+                    <div><dt>Type</dt><dd>Custom web system</dd></div>
+                    <div><dt>Access</dt><dd>Private, no public link</dd></div>
+                  </dl>
+                  <a class="textlink" href="mailto:geraldibina31@gmail.com?subject=Walkthrough%3A%20POS%20system">Ask for a walkthrough ↗</a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li class="row row--private" data-tags="custom">
+            <button class="row__head" type="button" aria-expanded="false" aria-controls="p-booking">
+              <span class="row__no mono">02</span>
+              <span class="row__thumb row__thumb--private mono" aria-hidden="true">BKG</span>
+              <span class="row__name">Booking system<span class="row__meta mono">Custom build · Scheduling · Private</span></span>
+              <span class="row__cell mono">Custom build</span>
+              <span class="row__cell mono">Scheduling &amp; bookings</span>
+              <span class="row__cell mono">Private client</span>
+              <span class="row__icon" aria-hidden="true"></span>
+            </button>
+            <div class="row__panel" id="p-booking">
+              <div class="row__inner">
+                <div class="row__info">
+                  <p>A booking system for taking and managing appointments online, built around the client's own schedule and rules.</p>
+                  <dl class="facts mono">
+                    <div><dt>Type</dt><dd>Custom web system</dd></div>
+                    <div><dt>Access</dt><dd>Private, no public link</dd></div>
+                  </dl>
+                  <a class="textlink" href="mailto:geraldibina31@gmail.com?subject=Walkthrough%3A%20Booking%20system">Ask for a walkthrough ↗</a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li class="row row--private" data-tags="custom">
+            <button class="row__head" type="button" aria-expanded="false" aria-controls="p-crm">
+              <span class="row__no mono">03</span>
+              <span class="row__thumb row__thumb--private mono" aria-hidden="true">CRM</span>
+              <span class="row__name">Custom CRM<span class="row__meta mono">Custom build · Customer management · Private</span></span>
+              <span class="row__cell mono">Custom build</span>
+              <span class="row__cell mono">Customer management</span>
+              <span class="row__cell mono">Private client</span>
+              <span class="row__icon" aria-hidden="true"></span>
+            </button>
+            <div class="row__panel" id="p-crm">
+              <div class="row__inner">
+                <div class="row__info">
+                  <p>A CRM that keeps customer records, history and follow-ups in one place, shaped around the client's own sales process.</p>
+                  <dl class="facts mono">
+                    <div><dt>Type</dt><dd>Custom web system</dd></div>
+                    <div><dt>Access</dt><dd>Private, no public link</dd></div>
+                  </dl>
+                  <a class="textlink" href="mailto:geraldibina31@gmail.com?subject=Walkthrough%3A%20Custom%20CRM">Ask for a walkthrough ↗</a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li class="row" data-tags="shopify" data-peek="assets/work/lubar-thumb.webp">
+            <button class="row__head" type="button" aria-expanded="false" aria-controls="p-lubar">
+              <span class="row__no mono">04</span>
+              <span class="row__thumb" aria-hidden="true"><img src="assets/work/lubar-thumb.webp" alt="" width="640" height="400" loading="lazy"></span>
               <span class="row__name">Lùbar<span class="row__meta mono">Shopify · Restaurant &amp; bar · Milan</span></span>
               <span class="row__cell mono">Shopify</span>
               <span class="row__cell mono">Restaurant &amp; bar</span>
@@ -143,9 +225,10 @@
             </div>
           </li>
 
-          <li class="row" data-tags="shopify" data-peek="assets/work/madalina.webp">
+          <li class="row" data-tags="shopify" data-peek="assets/work/madalina-thumb.webp">
             <button class="row__head" type="button" aria-expanded="false" aria-controls="p-madalina">
-              <span class="row__no mono">02</span>
+              <span class="row__no mono">05</span>
+              <span class="row__thumb" aria-hidden="true"><img src="assets/work/madalina-thumb.webp" alt="" width="640" height="400" loading="lazy"></span>
               <span class="row__name">Madalina Caminschi<span class="row__meta mono">Shopify · Fashion · Europe</span></span>
               <span class="row__cell mono">Shopify</span>
               <span class="row__cell mono">Fashion e-commerce</span>
@@ -170,9 +253,10 @@
             </div>
           </li>
 
-          <li class="row" data-tags="wordpress" data-peek="assets/work/azpainmed.webp">
+          <li class="row" data-tags="wordpress" data-peek="assets/work/azpainmed-thumb.webp">
             <button class="row__head" type="button" aria-expanded="false" aria-controls="p-azpain">
-              <span class="row__no mono">03</span>
+              <span class="row__no mono">06</span>
+              <span class="row__thumb" aria-hidden="true"><img src="assets/work/azpainmed-thumb.webp" alt="" width="640" height="400" loading="lazy"></span>
               <span class="row__name">AZ Pain Medicine<span class="row__meta mono">WordPress · Healthcare · Phoenix</span></span>
               <span class="row__cell mono">WordPress</span>
               <span class="row__cell mono">Healthcare</span>
@@ -197,9 +281,10 @@
             </div>
           </li>
 
-          <li class="row" data-tags="wordpress" data-peek="assets/work/rigopest.webp">
+          <li class="row" data-tags="wordpress" data-peek="assets/work/rigopest-thumb.webp">
             <button class="row__head" type="button" aria-expanded="false" aria-controls="p-rigo">
-              <span class="row__no mono">04</span>
+              <span class="row__no mono">07</span>
+              <span class="row__thumb" aria-hidden="true"><img src="assets/work/rigopest-thumb.webp" alt="" width="640" height="400" loading="lazy"></span>
               <span class="row__name">Rigo Pest Prevention<span class="row__meta mono">WordPress · Local service · Tucson</span></span>
               <span class="row__cell mono">WordPress</span>
               <span class="row__cell mono">Local service</span>
@@ -224,9 +309,10 @@
             </div>
           </li>
 
-          <li class="row" data-tags="wordpress" data-peek="assets/work/cleardefense.webp">
+          <li class="row" data-tags="wordpress" data-peek="assets/work/cleardefense-thumb.webp">
             <button class="row__head" type="button" aria-expanded="false" aria-controls="p-clear">
-              <span class="row__no mono">05</span>
+              <span class="row__no mono">08</span>
+              <span class="row__thumb" aria-hidden="true"><img src="assets/work/cleardefense-thumb.webp" alt="" width="640" height="400" loading="lazy"></span>
               <span class="row__name">ClearDefense Pest Control<span class="row__meta mono">WordPress · Local service · Multi-office</span></span>
               <span class="row__cell mono">WordPress</span>
               <span class="row__cell mono">Local service</span>
@@ -251,9 +337,10 @@
             </div>
           </li>
 
-          <li class="row" data-tags="wordpress" data-peek="assets/work/brandley.webp">
+          <li class="row" data-tags="wordpress" data-peek="assets/work/brandley-thumb.webp">
             <button class="row__head" type="button" aria-expanded="false" aria-controls="p-brandley">
-              <span class="row__no mono">06</span>
+              <span class="row__no mono">09</span>
+              <span class="row__thumb" aria-hidden="true"><img src="assets/work/brandley-thumb.webp" alt="" width="640" height="400" loading="lazy"></span>
               <span class="row__name">Brandley Pest Control<span class="row__meta mono">WordPress · Local service · Oklahoma</span></span>
               <span class="row__cell mono">WordPress</span>
               <span class="row__cell mono">Local service</span>
@@ -289,6 +376,11 @@
       </header>
 
       <div class="wrap">
+        <div class="cap rv">
+          <h3>Custom systems</h3>
+          <p>Business software built from scratch when a plugin or SaaS won't fit: point-of-sale, booking and CRM systems, with the database, admin screens and integrations behind them.</p>
+          <p class="cap__tools mono">PHP · Laravel · JavaScript · React · Next.js · MySQL · REST APIs</p>
+        </div>
         <div class="cap rv">
           <h3>WordPress</h3>
           <p>Custom themes and plugins built to be edited by the people who own the site. WooCommerce stores, ACF and Gutenberg blocks, and Elementor, Divi or Beaver Builder when the project calls for a builder.</p>
@@ -372,7 +464,12 @@
         <div class="xp rv">
           <p class="xp__when mono">2022 — 2024</p>
           <div><h3>TVL — Computer Programming</h3><p class="xp__org">Voctech Senior High School</p></div>
-          <p class="xp__note muted">Senior high school, web development track.</p>
+          <p class="xp__note muted">Senior high school, web development track. Honor student.</p>
+        </div>
+        <div class="xp rv">
+          <p class="xp__when mono">NC II</p>
+          <div><h3>Computer Systems Servicing</h3><p class="xp__org">TESDA National Certificate II</p></div>
+          <p class="xp__note muted">Installing, configuring and troubleshooting computers and networks. Earned at Voctech Senior High School.</p>
         </div>
       </div>
     </section>
@@ -385,7 +482,7 @@
       </header>
 
       <div class="wrap contact">
-        <p class="contact__lead rv">Have a site that needs building, fixing or speeding up? Tell me what's going on.</p>
+        <p class="contact__lead rv">Need a system built, or a site fixed or sped up? Tell me what's going on.</p>
         <div class="contact__mail rv">
           <a class="contact__email" href="mailto:geraldibina31@gmail.com?subject=Project%20inquiry">geraldibina31@gmail.com</a>
           <button class="tool tool--copy js-copy" type="button"><span class="js-copy-label">Copy address</span></button>
@@ -409,7 +506,13 @@
   </footer>
 
   <!-- Hover preview (desktop) -->
-  <div class="peek" aria-hidden="true"><img alt="" width="1440" height="900"></div>
+  <div class="peek" aria-hidden="true"><img alt="" width="640" height="400"></div>
+
+  <!-- Mobile contact dock: appears after the intro, hides at Contact -->
+  <div class="dock" aria-label="Quick contact">
+    <a class="dock__main" href="mailto:geraldibina31@gmail.com?subject=Project%20inquiry">Email Gerald <span aria-hidden="true">↗</span></a>
+    <a class="dock__alt" href="resume.html">Résumé</a>
+  </div>
 
   <!-- Quick menu -->
   <dialog class="cmdk" aria-label="Quick menu">
@@ -430,7 +533,8 @@
     "email": "mailto:geraldibina31@gmail.com",
     "address": { "@type": "PostalAddress", "addressLocality": "Talisay City", "addressRegion": "Cebu", "addressCountry": "PH" },
     "sameAs": ["https://www.linkedin.com/in/gerald-ibina/", "https://github.com/dlarskie7"],
-    "knowsAbout": ["WordPress", "Shopify", "WooCommerce", "PHP", "JavaScript", "Technical SEO", "Model Context Protocol", "Prompt engineering", "AI agent loops"]
+    "hasCredential": { "@type": "EducationalOccupationalCredential", "name": "NC II — Computer Systems Servicing", "recognizedBy": { "@type": "Organization", "name": "TESDA" } },
+    "knowsAbout": ["Custom web systems", "POS systems", "Booking systems", "CRM", "Laravel", "WordPress", "Shopify", "WooCommerce", "PHP", "JavaScript", "Technical SEO", "Model Context Protocol", "Prompt engineering", "AI agent loops"]
   }
   </script>
   <script src="script.js" defer></script>

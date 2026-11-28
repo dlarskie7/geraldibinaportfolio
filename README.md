@@ -8,7 +8,8 @@ Plain HTML, CSS and JavaScript. No framework, no build step.
 - `styles.css` — colour and type tokens at the top (`:root`), light + dark themes
 - `script.js` — project rows, hover preview, filters, quick menu (Ctrl/⌘ K), clock, load-speed readout
 - `resume.html` + `assets/Gerald-Ibina-Resume.pdf` — web résumé and its PDF
-- `assets/work/` — screenshots: `name.webp` (first screen, used for hover previews) and `name-full.webp` (full homepage, scrolls inside the open row)
+- `assets/work/` — screenshots: `name-thumb.webp` (640×400, hover preview + mobile row thumbnail), `name.webp` (first screen) and `name-full.webp` (full homepage, scrolls inside the open row)
+- Private projects (POS, booking, CRM) are rows with `class="row row--private"` and no screenshot
 - `serve.mjs` — optional local preview server
 
 ## Preview locally
